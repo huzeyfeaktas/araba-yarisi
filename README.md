@@ -41,6 +41,3 @@ python oyun.py
 
 ---
 
-## 🎓 Not
-Bu proje bir **bitirme projesi** olarak hazırlanmıştır.  
-Amaç, yapay zekâ destekli el hareketi takibi ile **oyun deneyimini farklı bir boyuta taşımaktır.**  
